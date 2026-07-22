@@ -16,8 +16,10 @@ jobs:
         with:
           node-version: 18
 
-      - name: Install Dependencies
-        run: npm install
+      - name: Clean install dependencies
+        run: |
+          rm -rf node_modules package-lock.json
+          npm install
 
       - name: Build Project
         run: npm run build
@@ -26,4 +28,3 @@ jobs:
         uses: JamesIves/github-pages-deploy-action@v4
         with:
             folder: dist
-            
