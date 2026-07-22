@@ -1,0 +1,6 @@
+{
+  "name": "Napa Valley Wine & Cigar",
+  "description": "Napa Valley's premier luxury boutique retailer offering fine wines, artisanal cigars, cedar humidors, and bespoke gift experiences.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
